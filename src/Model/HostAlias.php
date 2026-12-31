@@ -42,9 +42,9 @@ class HostAlias
      */
     public function replaceHost(Store $store, string $url): string
     {
-        $alias = $this->getRequestHost();
+        $alias = $this->getAlias($store);
 
-        if ($alias === '' || ! in_array($alias, $this->getAliases($store), true)) {
+        if ($alias === '') {
             return $url;
         }
 
@@ -55,6 +55,20 @@ class HostAlias
         }
 
         return $this->variables->stringValueOrDefault(preg_replace(self::URL_PATTERN, '${1}' . $alias, $url));
+    }
+
+    /**
+     * Returns the host name of the request if it is an alias of the store, otherwise an empty string.
+     *
+     * @param Store $store
+     *
+     * @return string
+     */
+    public function getAlias(Store $store): string
+    {
+        $host = $this->getRequestHost();
+
+        return $host !== '' && in_array($host, $this->getAliases($store), true) ? $host : '';
     }
 
     /**
