@@ -1,0 +1,4 @@
+"General", "Algemeen"
+"Host Aliases", "Host-aliassen"
+"Host Names", "Hostnamen"
+"One host name per line, without https:// and without port. The store is served under these host names without redirecting to its base URL.", "Eén hostnaam per regel, zonder https:// en zonder poort. De winkel is onder deze hostnamen bereikbaar zonder door te sturen naar de basis-URL."

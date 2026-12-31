@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+
+<!--
+ * @author      Andreas Knollmann
+ * @copyright   Copyright (c) 2014-2026 Softwareentwicklung Andreas Knollmann
+ * @license     http://www.opensource.org/licenses/mit-license.php MIT
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <section id="infrangible_storehostalias" translate="label" type="text" sortOrder="1270" showInDefault="0" showInWebsite="1" showInStore="1">
+            <label>Host Aliases</label>
+            <tab>infrangible</tab>
+            <resource>Infrangible_StoreHostAlias::config_infrangible_storehostalias</resource>
+            <group id="general" translate="label" type="text" sortOrder="10" showInDefault="0" showInWebsite="1" showInStore="1">
+                <label>General</label>
+                <field id="hosts" translate="label comment" type="textarea" sortOrder="10" showInDefault="0" showInWebsite="1" showInStore="1">
+                    <label>Host Names</label>
+                    <comment>One host name per line, without https:// and without port. The store is served under these host names without redirecting to its base URL.</comment>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>

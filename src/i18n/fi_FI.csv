@@ -1,0 +1,4 @@
+"General", "Yleiset"
+"Host Aliases", "Isäntäaliakset"
+"Host Names", "Isäntänimet"
+"One host name per line, without https:// and without port. The store is served under these host names without redirecting to its base URL.", "Yksi isäntänimi riviä kohti, ilman https://-alkua ja ilman porttia. Kauppa on käytettävissä näillä isäntänimillä ilman uudelleenohjausta perus-URL-osoitteeseen."

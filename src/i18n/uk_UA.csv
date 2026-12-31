@@ -1,0 +1,4 @@
+"General", "Загальні"
+"Host Aliases", "Псевдоніми хоста"
+"Host Names", "Імена хостів"
+"One host name per line, without https:// and without port. The store is served under these host names without redirecting to its base URL.", "Одне ім’я хоста в рядку, без https:// і без порту. Магазин доступний за цими іменами без переспрямування на базову URL-адресу."
