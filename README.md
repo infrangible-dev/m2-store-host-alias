@@ -11,6 +11,7 @@ the data of the live shop, without a store view of its own.
 - If the host name of the request is one of the set aliases, it replaces the host name of the base URLs: of links,
   forms, scripts, styles and images.
 - Scheme, port and path of the base URLs stay the same.
+- Cached parts of the pages are kept separately for each alias.
 - Base URLs with another host name, for example of a CDN for images, do not change.
 - Only the set host names are used. A request with any other host name is redirected to the base URL as before, so
   nobody can place foreign links in the shop.
