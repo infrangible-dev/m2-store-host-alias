@@ -1,0 +1,4 @@
+"General", "Obecné"
+"Host Aliases", "Aliasy hostitele"
+"Host Names", "Názvy hostitelů"
+"One host name per line, without https:// and without port. The store is served under these host names without redirecting to its base URL.", "Jeden název hostitele na řádek, bez https:// a bez portu. Obchod je dostupný pod těmito názvy bez přesměrování na základní URL."

@@ -1,0 +1,4 @@
+"General", "Geral"
+"Host Aliases", "Aliases de anfitrião"
+"Host Names", "Nomes de anfitrião"
+"One host name per line, without https:// and without port. The store is served under these host names without redirecting to its base URL.", "Um nome de anfitrião por linha, sem https:// e sem porta. A loja está acessível com estes nomes sem redirecionar para o seu URL base."

@@ -1,0 +1,4 @@
+"General", "Generelt"
+"Host Aliases", "Værtsaliasser"
+"Host Names", "Værtsnavne"
+"One host name per line, without https:// and without port. The store is served under these host names without redirecting to its base URL.", "Ét værtsnavn pr. linje, uden https:// og uden port. Butikken kan nås under disse værtsnavne uden at omdirigere til sin basis-URL."
